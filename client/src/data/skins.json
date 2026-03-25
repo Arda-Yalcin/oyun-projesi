@@ -1,0 +1,5 @@
+[
+  { "id": "basic", "name": "Temel Kostum", "price": 0 },
+  { "id": "shadow", "name": "Golge Deri", "price": 150 },
+  { "id": "hunter", "name": "Avci Seti", "price": 250 }
+]

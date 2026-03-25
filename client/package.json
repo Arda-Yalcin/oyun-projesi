@@ -1,0 +1,16 @@
+{
+  "name": "survival-client",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@babylonjs/loaders": "^8.0.0",
+    "babylonjs": "^8.0.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}

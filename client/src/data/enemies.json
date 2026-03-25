@@ -1,0 +1,26 @@
+[
+  {
+    "id": "wolf",
+    "name": "Kurt",
+    "hp": 36,
+    "damage": 8,
+    "xp": 12,
+    "speed": 0.06
+  },
+  {
+    "id": "bandit",
+    "name": "Haydut",
+    "hp": 54,
+    "damage": 12,
+    "xp": 18,
+    "speed": 0.045
+  },
+  {
+    "id": "tower_guard",
+    "name": "Kule Muhafizi",
+    "hp": 82,
+    "damage": 16,
+    "xp": 28,
+    "speed": 0.035
+  }
+]

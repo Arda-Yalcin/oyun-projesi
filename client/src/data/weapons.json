@@ -1,0 +1,5 @@
+[
+  { "id": "rusty_sword", "name": "Pasli Kilic", "price": 0, "damage": 5 },
+  { "id": "steel_blade", "name": "Celik Bicak", "price": 200, "damage": 9 },
+  { "id": "raider_axe", "name": "Yagmaci Baltasi", "price": 350, "damage": 13 }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "scrap_metal",
+    "name": "Hurda Metal",
+    "type": "sellable",
+    "value": 12,
+    "rarity": "common"
+  },
+  {
+    "id": "animal_hide",
+    "name": "Hayvan Derisi",
+    "type": "sellable",
+    "value": 18,
+    "rarity": "common"
+  },
+  {
+    "id": "fang",
+    "name": "Keskin Dis",
+    "type": "sellable",
+    "value": 22,
+    "rarity": "common"
+  },
+  {
+    "id": "bone_fragment",
+    "name": "Kemik Parcasi",
+    "type": "sellable",
+    "value": 16,
+    "rarity": "common"
+  },
+  {
+    "id": "silver_ring",
+    "name": "Gumus Yuzuk",
+    "type": "sellable",
+    "value": 38,
+    "rarity": "rare"
+  },
+  {
+    "id": "valuable_necklace",
+    "name": "Degerli Kolye",
+    "type": "sellable",
+    "value": 64,
+    "rarity": "rare"
+  },
+  {
+    "id": "ancient_relic",
+    "name": "Antik Kalinti",
+    "type": "sellable",
+    "value": 90,
+    "rarity": "epic"
+  },
+  {
+    "id": "healing_herb",
+    "name": "Iyilestirme Otu",
+    "type": "usable",
+    "value": 20,
+    "rarity": "common",
+    "heal": 20
+  },
+  {
+    "id": "bandage",
+    "name": "Bandaj",
+    "type": "usable",
+    "value": 28,
+    "rarity": "common",
+    "heal": 35
+  },
+  {
+    "id": "boss_trophy",
+    "name": "Boss Kupasi",
+    "type": "sellable",
+    "value": 180,
+    "rarity": "epic"
+  }
+]
